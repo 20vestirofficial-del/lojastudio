@@ -1,0 +1,7 @@
+{
+  "name": "Neon Studio AI",
+  "description": "Professional Virtual Try-On with Custom Neon Backgrounds using Google Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
